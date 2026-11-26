@@ -7,6 +7,9 @@ const LINE =
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`entry must be 1-200 characters, got ${LINE.length}`);
 }
+if (LINE !== LINE.trim()) {
+  throw new Error("entry must not have leading or trailing whitespace");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
