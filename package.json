@@ -1,0 +1,1 @@
+{"description":"Name the Robot Band — make.fun entry: The Firmware Boys","license":"MIT","main":"main.ts","name":"makefun-robot-band","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
